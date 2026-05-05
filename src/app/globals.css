@@ -1,26 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fffaf4;
+  --foreground: #053f3b;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: "Tajawal", "DIN Next LT Arabic", Arial, "Tahoma", sans-serif;
+  --font-mono: "Courier New", monospace;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Tajawal", "DIN Next LT Arabic", Arial, Tahoma, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.marble-surface {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(255, 244, 232, 0.72)),
+    radial-gradient(circle at 18% 20%, rgba(255, 255, 255, 0.8), transparent 28%),
+    linear-gradient(120deg, transparent 0 38%, rgba(255, 255, 255, 0.62) 39%, transparent 42%),
+    linear-gradient(155deg, transparent 0 58%, rgba(255, 255, 255, 0.46) 59%, transparent 62%),
+    #f6e6d6;
 }
